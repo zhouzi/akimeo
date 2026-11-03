@@ -1,0 +1,23 @@
+{
+  "name": "@akimeo/donnees-reglementaires",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "fetch": "tsx ./bin/fetch.ts",
+    "postfetch": "prettier --write ./src/index.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "date-fns": "catalog:",
+    "es-toolkit": "catalog:",
+    "prettier": "catalog:",
+    "tsx": "catalog:",
+    "typescript": "catalog:",
+    "yaml": "catalog:"
+  }
+}

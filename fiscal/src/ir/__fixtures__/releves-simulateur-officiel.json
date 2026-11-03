@@ -1,0 +1,1180 @@
+[
+  {
+    "description": "célibataire, salaire 36k",
+    "dateReleve": "2026-10-21T08:46:38.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 36000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 2824,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "concubinage, salaire 36k, déclarant 2 sans revenus",
+    "dateReleve": "2026-10-21T08:46:38.000Z",
+    "foyer": {
+      "situationFamiliale": "concubinage",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 36000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "declarant2": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 2824,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "pacsé, salaire 36k, déclarant 2 sans revenus",
+    "dateReleve": "2026-10-21T08:46:39.000Z",
+    "foyer": {
+      "situationFamiliale": "pacse",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 36000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "declarant2": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 0,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "marié, salaires 36k + 21.6k",
+    "dateReleve": "2026-10-21T08:46:40.000Z",
+    "foyer": {
+      "situationFamiliale": "marie",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 36000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "declarant2": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 21600
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 3092,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "célibataire, salaire 36k, 1 enfant non scolarisé",
+    "dateReleve": "2026-10-21T08:46:41.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 36000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [
+        {
+          "dateNaissance": "2013-12-31T23:00:00.000Z",
+          "scolarite": null,
+          "fraisDeGarde": null
+        }
+      ],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 1500,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "célibataire, salaire 36k, 1 enfant collégien",
+    "dateReleve": "2026-10-21T08:46:42.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 36000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [
+        {
+          "dateNaissance": "2013-12-31T23:00:00.000Z",
+          "scolarite": "collegien",
+          "fraisDeGarde": null
+        }
+      ],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 1439,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "célibataire, salaire 36k, PER 4560",
+    "dateReleve": "2026-10-21T08:46:43.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 36000
+          }
+        ],
+        "placements": [
+          {
+            "valeur": {
+              "versements": 0,
+              "plusValue": 0
+            },
+            "versementsAnnuels": 4560,
+            "retraitsAnnuels": 0,
+            "enveloppe": "per",
+            "rendementAnnuel": 0
+          }
+        ],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 1697,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "pacsé, salaires 36k + 36k, don utilité publique 500",
+    "dateReleve": "2026-10-21T08:46:44.000Z",
+    "foyer": {
+      "situationFamiliale": "pacse",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 36000
+          }
+        ],
+        "placements": [],
+        "dons": [
+          {
+            "nature": "utilite-publique",
+            "montantAnnuel": 500
+          }
+        ],
+        "versementLiberatoire": false
+      },
+      "declarant2": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 36000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 5318,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "célibataire, salaire 36k, don personnes en difficulté 5000",
+    "dateReleve": "2026-10-21T08:46:45.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 36000
+          }
+        ],
+        "placements": [],
+        "dons": [
+          {
+            "nature": "personne-en-difficulte",
+            "montantAnnuel": 5000
+          }
+        ],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 0,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "célibataire, salaire 150k, dons multiples (politiques + difficulté + utilité publique)",
+    "dateReleve": "2026-10-21T08:46:45.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 150000
+          }
+        ],
+        "placements": [],
+        "dons": [
+          {
+            "nature": "partis-politiques",
+            "montantAnnuel": 50000
+          },
+          {
+            "nature": "personne-en-difficulte",
+            "montantAnnuel": 50000
+          },
+          {
+            "nature": "utilite-publique",
+            "montantAnnuel": 50000
+          }
+        ],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 19954,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "célibataire, micro-BNC 40k",
+    "dateReleve": "2026-10-21T08:46:46.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "micro-bnc",
+            "montantAnnuel": 40000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 1468,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "célibataire, micro-BNC 40k + micro-BIC services 20k",
+    "dateReleve": "2026-10-21T08:46:47.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "micro-bnc",
+            "montantAnnuel": 40000
+          },
+          {
+            "nature": "micro-bic-services",
+            "montantAnnuel": 20000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 4024,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "célibataire, micro-BIC marchandises 100k",
+    "dateReleve": "2026-10-21T08:46:48.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "micro-bic-marchandises",
+            "montantAnnuel": 100000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 1883,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "marié, micro-BNC 60k VL + salaire 36k",
+    "dateReleve": "2026-10-21T08:46:49.000Z",
+    "foyer": {
+      "situationFamiliale": "marie",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "micro-bnc",
+            "montantAnnuel": 60000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": true
+      },
+      "declarant2": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 36000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 3514,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "célibataire, micro-foncier 10k",
+    "dateReleve": "2026-10-21T08:46:49.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "micro-foncier",
+            "montantAnnuel": 10000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 0,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "célibataire, foncier réel 20k",
+    "dateReleve": "2026-10-21T08:46:50.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "foncier",
+            "montantAnnuel": 20000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 445,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "célibataire, déficit foncier -10k",
+    "dateReleve": "2026-10-21T08:46:51.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "foncier",
+            "montantAnnuel": -10000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 0,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "pacsé, micro-BNC 60k VL + micro-BIC marchandises 80k VL",
+    "dateReleve": "2026-10-21T08:46:52.000Z",
+    "foyer": {
+      "situationFamiliale": "pacse",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "micro-bnc",
+            "montantAnnuel": 60000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": true
+      },
+      "declarant2": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "micro-bic-marchandises",
+            "montantAnnuel": 80000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": true
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 0,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "célibataire, salaire 36k, emploi à domicile ménage 50k",
+    "dateReleve": "2026-10-21T08:46:53.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 36000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": [
+        {
+          "type": "menage",
+          "remunerationAnnuelle": 50000
+        }
+      ]
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 0,
+      "montantQuiVousSeraRembourse": 3176
+    }
+  },
+  {
+    "description": "célibataire, salaire 36k, 1 enfant, emplois à domicile multiples (ménage + jardinage + informatique + bricolage)",
+    "dateReleve": "2026-10-21T08:46:54.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 36000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [
+        {
+          "dateNaissance": "2013-12-31T23:00:00.000Z",
+          "scolarite": null,
+          "fraisDeGarde": null
+        }
+      ],
+      "impositionRCM": "pfu",
+      "emploisADomicile": [
+        {
+          "type": "menage",
+          "remunerationAnnuelle": 500
+        },
+        {
+          "type": "jardinage",
+          "remunerationAnnuelle": 3000
+        },
+        {
+          "type": "assistance-informatique",
+          "remunerationAnnuelle": 200
+        },
+        {
+          "type": "petit-bricolage",
+          "remunerationAnnuelle": 800
+        }
+      ]
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 200,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "célibataire, RCM 40k au barème",
+    "dateReleve": "2026-10-21T08:46:55.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "rcm",
+            "montantAnnuel": 40000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "bareme",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 1084,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "célibataire, salaire 36k + RCM 20k au barème",
+    "dateReleve": "2026-10-21T08:46:56.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 36000
+          },
+          {
+            "nature": "rcm",
+            "montantAnnuel": 20000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "bareme",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 6424,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "célibataire, RCM 40k au PFU",
+    "dateReleve": "2026-10-21T08:46:57.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "rcm",
+            "montantAnnuel": 40000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 5120,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "veuf, salaire 80k, sans enfant",
+    "dateReleve": "2026-10-21T08:46:58.000Z",
+    "foyer": {
+      "situationFamiliale": "veuf",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 80000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 14704,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "veuf, salaire 80k, 1 enfant",
+    "dateReleve": "2026-10-21T08:46:59.000Z",
+    "foyer": {
+      "situationFamiliale": "veuf",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 80000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [
+        {
+          "dateNaissance": "2013-12-31T23:00:00.000Z",
+          "scolarite": null,
+          "fraisDeGarde": null
+        }
+      ],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 7272,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "veuf, salaire 80k, 2 enfants",
+    "dateReleve": "2026-10-21T08:47:00.000Z",
+    "foyer": {
+      "situationFamiliale": "veuf",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 80000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [
+        {
+          "dateNaissance": "2013-12-31T23:00:00.000Z",
+          "scolarite": null,
+          "fraisDeGarde": null
+        },
+        {
+          "dateNaissance": "2013-12-31T23:00:00.000Z",
+          "scolarite": null,
+          "fraisDeGarde": null
+        }
+      ],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 5465,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "veuf, salaire 80k, 3 enfants",
+    "dateReleve": "2026-10-21T08:47:01.000Z",
+    "foyer": {
+      "situationFamiliale": "veuf",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 80000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [
+        {
+          "dateNaissance": "2013-12-31T23:00:00.000Z",
+          "scolarite": null,
+          "fraisDeGarde": null
+        },
+        {
+          "dateNaissance": "2013-12-31T23:00:00.000Z",
+          "scolarite": null,
+          "fraisDeGarde": null
+        },
+        {
+          "dateNaissance": "2013-12-31T23:00:00.000Z",
+          "scolarite": null,
+          "fraisDeGarde": null
+        }
+      ],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 2816,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "divorcé, salaire 80k, sans enfant",
+    "dateReleve": "2026-10-21T08:47:02.000Z",
+    "foyer": {
+      "situationFamiliale": "divorce",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 80000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 14704,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "divorcé, salaire 80k, 1 enfant",
+    "dateReleve": "2026-10-21T08:47:04.000Z",
+    "foyer": {
+      "situationFamiliale": "divorce",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 80000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [
+        {
+          "dateNaissance": "2013-12-31T23:00:00.000Z",
+          "scolarite": null,
+          "fraisDeGarde": null
+        }
+      ],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 12897,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "divorcé, salaire 80k, 2 enfants",
+    "dateReleve": "2026-10-21T08:47:04.000Z",
+    "foyer": {
+      "situationFamiliale": "divorce",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 80000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [
+        {
+          "dateNaissance": "2013-12-31T23:00:00.000Z",
+          "scolarite": null,
+          "fraisDeGarde": null
+        },
+        {
+          "dateNaissance": "2013-12-31T23:00:00.000Z",
+          "scolarite": null,
+          "fraisDeGarde": null
+        }
+      ],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 11090,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "divorcé, salaire 80k, 3 enfants",
+    "dateReleve": "2026-10-21T08:47:05.000Z",
+    "foyer": {
+      "situationFamiliale": "divorce",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 80000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [
+        {
+          "dateNaissance": "2013-12-31T23:00:00.000Z",
+          "scolarite": null,
+          "fraisDeGarde": null
+        },
+        {
+          "dateNaissance": "2013-12-31T23:00:00.000Z",
+          "scolarite": null,
+          "fraisDeGarde": null
+        },
+        {
+          "dateNaissance": "2013-12-31T23:00:00.000Z",
+          "scolarite": null,
+          "fraisDeGarde": null
+        }
+      ],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 7476,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "célibataire, salaire 36k, 1 enfant 4 ans, frais de garde 2000",
+    "dateReleve": "2026-10-21T08:47:06.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 36000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [
+        {
+          "dateNaissance": "2022-10-21T08:47:06.000Z",
+          "scolarite": null,
+          "fraisDeGarde": 2000
+        }
+      ],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 500,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "marié, salaires 45k + 30k, 2 enfants 4 ans, frais de garde 3500 + 1500",
+    "dateReleve": "2026-10-21T08:47:07.000Z",
+    "foyer": {
+      "situationFamiliale": "marie",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 45000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "declarant2": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 30000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [
+        {
+          "dateNaissance": "2022-10-21T08:47:07.000Z",
+          "scolarite": null,
+          "fraisDeGarde": 3500
+        },
+        {
+          "dateNaissance": "2022-10-21T08:47:07.000Z",
+          "scolarite": null,
+          "fraisDeGarde": 1500
+        }
+      ],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 1097,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "pacsé, salaires 60k + 40k, 1 enfant 4 ans, frais de garde 8000 (au-dessus du plafond)",
+    "dateReleve": "2026-10-21T08:47:09.000Z",
+    "foyer": {
+      "situationFamiliale": "pacse",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 60000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "declarant2": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 40000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [
+        {
+          "dateNaissance": "2022-10-21T08:47:09.000Z",
+          "scolarite": null,
+          "fraisDeGarde": 8000
+        }
+      ],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 9651,
+      "montantQuiVousSeraRembourse": 0
+    }
+  },
+  {
+    "description": "célibataire, salaire 25k, 1 enfant 10 ans (trop âgé) + 1 enfant 4 ans sans frais",
+    "dateReleve": "2026-10-21T08:47:10.000Z",
+    "foyer": {
+      "situationFamiliale": "celibataire",
+      "declarant1": {
+        "dateNaissance": "1985-12-31T23:00:00.000Z",
+        "revenus": [
+          {
+            "nature": "salaire",
+            "montantAnnuel": 25000
+          }
+        ],
+        "placements": [],
+        "dons": [],
+        "versementLiberatoire": false
+      },
+      "enfants": [
+        {
+          "dateNaissance": "2016-10-21T08:47:10.000Z",
+          "scolarite": null,
+          "fraisDeGarde": 3500
+        },
+        {
+          "dateNaissance": "2022-10-21T08:47:10.000Z",
+          "scolarite": null,
+          "fraisDeGarde": null
+        }
+      ],
+      "impositionRCM": "pfu",
+      "emploisADomicile": []
+    },
+    "resultatOfficiel": {
+      "impotSurLeRevenuNet": 0,
+      "montantQuiVousSeraRembourse": 0
+    }
+  }
+]

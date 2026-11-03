@@ -1,21 +1,8 @@
 {
-  "name": "akimeo",
   "private": true,
+  "packageManager": "pnpm@10.24.0",
   "scripts": {
-    "lint": "turbo run lint",
-    "ci:lint": "turbo run ci:lint",
-    "test": "turbo run test",
-    "ci:test": "turbo run ci:test",
-    "test:integration": "turbo run test:integration",
-    "ci:test:integration": "turbo run ci:test:integration",
-    "typecheck": "turbo run typecheck",
-    "format": "turbo run format"
-  },
-  "devDependencies": {
-    "turbo": "^2.5.4"
-  },
-  "packageManager": "pnpm@10.13.1",
-  "engines": {
-    "node": ">=18"
+    "typecheck": "pnpm --recursive run typecheck",
+    "test": "pnpm --recursive run test --run"
   }
 }

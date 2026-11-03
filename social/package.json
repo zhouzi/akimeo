@@ -1,0 +1,29 @@
+{
+  "private": true,
+  "name": "@akimeo/social",
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "test": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "exports": {
+    "./*": "./src/*.ts"
+  },
+  "dependencies": {
+    "@akimeo/donnees-reglementaires": "workspace:*",
+    "@akimeo/fiscal": "workspace:*",
+    "@akimeo/modele": "workspace:*",
+    "es-toolkit": "catalog:",
+    "modele-as": "catalog:",
+    "modele-social": "catalog:",
+    "modele-ti": "catalog:",
+    "publicodes": "catalog:",
+    "type-fest": "catalog:"
+  },
+  "devDependencies": {
+    "prettier": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}
