@@ -13,18 +13,22 @@ import { creerEnfant } from "@akimeo/modele/personne/helpers";
 import { ENVELOPPE_PLACEMENT } from "@akimeo/modele/placement/constants";
 import { creerPlacement } from "@akimeo/modele/placement/helpers";
 import { NATURE_REVENU } from "@akimeo/modele/revenu/constants";
-import { subYears } from "date-fns";
+import { startOfYear, subYears } from "date-fns";
 
 /**
  * Les foyers dont l'IR dû est comparé au simulateur officiel.
  *
- * Les dates de naissance se calculent à partir de `maintenant`, et celles que
- * `@akimeo/modele` donne par défaut à partir de l'horloge : un relevé ne se
- * recrée à l'identique qu'avec l'horloge et le fuseau du jour du relevé.
+ * Les dates de naissance se calculent à partir du début de l'année de
+ * `maintenant`, et celles que `@akimeo/modele` donne par défaut à partir du
+ * début de l'année de l'horloge : les foyers ne changent qu'au changement
+ * d'année, dans le fuseau du relevé. Un relevé sans changement de résultat
+ * laisse ainsi les fixtures intactes.
  */
 export function creerFoyersDeTest(
   maintenant = new Date(),
 ): [description: string, foyer: Foyer][] {
+  const debutDAnnee = startOfYear(maintenant);
+
   return [
     [
       "célibataire, salaire 36k",
@@ -606,7 +610,7 @@ export function creerFoyersDeTest(
         },
         enfants: [
           creerEnfant({
-            dateNaissance: subYears(maintenant, 4),
+            dateNaissance: subYears(debutDAnnee, 4),
             fraisDeGarde: 2000,
           }),
         ],
@@ -634,11 +638,11 @@ export function creerFoyersDeTest(
         },
         enfants: [
           creerEnfant({
-            dateNaissance: subYears(maintenant, 4),
+            dateNaissance: subYears(debutDAnnee, 4),
             fraisDeGarde: 3500,
           }),
           creerEnfant({
-            dateNaissance: subYears(maintenant, 4),
+            dateNaissance: subYears(debutDAnnee, 4),
             fraisDeGarde: 1500,
           }),
         ],
@@ -666,7 +670,7 @@ export function creerFoyersDeTest(
         },
         enfants: [
           creerEnfant({
-            dateNaissance: subYears(maintenant, 4),
+            dateNaissance: subYears(debutDAnnee, 4),
             fraisDeGarde: 8000, // Au-dessus du plafond
           }),
         ],
@@ -686,11 +690,11 @@ export function creerFoyersDeTest(
         },
         enfants: [
           creerEnfant({
-            dateNaissance: subYears(maintenant, 10), // Trop agé
+            dateNaissance: subYears(debutDAnnee, 10), // Trop agé
             fraisDeGarde: 3500,
           }),
           creerEnfant({
-            dateNaissance: subYears(maintenant, 4),
+            dateNaissance: subYears(debutDAnnee, 4),
             fraisDeGarde: null, // Pas de frais de garde
           }),
         ],
