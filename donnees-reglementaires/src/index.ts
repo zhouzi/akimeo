@@ -421,7 +421,7 @@ export default {
          * @description Smic brut mensuel
          * {@link https://raw.githubusercontent.com/openfisca/openfisca-france/refs/heads/master/openfisca_france/parameters/marche_travail/salaire_minimum/smic/smic_b_mensuel.yaml Source}
          */
-        smic_b_mensuel: 1867.02,
+        smic_b_mensuel: 1897.35,
       },
     },
   },
